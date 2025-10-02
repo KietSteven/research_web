@@ -1,0 +1,204 @@
+<!-- [:en]&nbsp;
+
+[rev_slider alias="sanigo"][/rev_slider]
+<p style="text-align: center;">WELCOME</p>[:vi]<h3 style="text-align: left;">[rev_slider alias="sanigo"][/rev_slider]</h3>
+<h3 style="text-align: center;">WELCOME</h3>[:de]				<a href="#" target="_self" itemprop="url">
+				<img src="http://viamlab.com/wp-content/uploads/2017/04/home-1.jpg" alt="" itemprop="image"  />
+				</a>
+	<h3><a href="#" target="_self">Product / Service #1</a></h3>		
+			<p>Whatever your company is most known for should go right here, whether that's bratwurst or baseball caps or vampire bat removal.</p>
+<a href="#" target="_self">Learn More</a>		 
+				<a href="#" target="_self" itemprop="url">
+				<img src="http://viamlab.com/wp-content/uploads/2017/04/home-2.jpg" alt="" itemprop="image"  />
+				</a>
+	<h3><a href="#" target="_self">Product / Service #2</a></h3>		
+			<p>What's another popular item you have for sale or trade? Talk about it here in glowing, memorable terms so site visitors have to have it.</p>
+<a href="#" target="_self">Learn More</a>		 
+				<a href="#" target="_self" itemprop="url">
+				<img src="http://viamlab.com/wp-content/uploads/2017/04/home-3.jpg" alt="" itemprop="image"  />
+				</a>
+	<h3><a href="#" target="_self">Product / Service #3</a></h3>		
+			<p>Don't think of this product or service as your third favorite, think of it as the bronze medalist in an Olympic medals sweep of great products/services.</p>
+<a href="#" target="_self">Learn More</a>		 
+	<h3>Your Main Message</h3>
+<p>Use this space to tell people what your company does and why and how it does it. What're you known for? Who likes you? What's your number one competitive advantage?</p>
+<p>Include all the things that make your business unique and better than the competition. Do you have a patented 13-step process for taxidermy that results in the most lifelike stuffed owls? You gotta mention that.</p>
+<p>Other good things to weave into this copy include: awards won, distinctions given, number of products sold, company philosophy (just keep it short), interesting company history bits, and anything that makes a reader think you'd be awesome to do business with.</p>
+				<img src="http://viamlab.com/wp-content/uploads/2017/04/home-4.jpg" alt="home-4" itemprop="image"  />
+		<h3>Next Steps...</h3>
+		<p>This is should be a prospective customer's number one call to action, e.g., requesting</p>
+			<a href="" target="_self" role="button">
+							Call to Action
+					</a>
+[:] -->
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ViamLab Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    <style>
+        /* --- CSS Reset & General Styling --- */
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        background-color: white;
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        display: flex;
+        flex-direction: column; /* THAY ĐỔI QUAN TRỌNG: Xếp các mục theo chiều dọc */
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        padding: 20px;
+        gap: 40px; /* THÊM MỚI: Tạo khoảng cách 40px giữa tiêu đề và khối container */
+    }
+ 
+    h1 {
+        font-size: 3rem; /* Kích thước chữ to hơn */
+        color: black;    /* Màu chữ trắng */
+        font-weight: bold;
+        text-align: center; /* Căn giữa tiêu đề */
+    }
+
+    h2 {
+        font-size: 3rem; /* Kích thước chữ to hơn */
+        color: black;
+    }
+
+    /* --- Container for the boxes --- */
+    .container {
+        display: flex;
+        flex-wrap: wrap; /* Cho phép các box xuống dòng trên màn hình nhỏ */
+        gap: 20px; /* Khoảng cách giữa các box */
+        justify-content: center;
+    }
+
+    /* --- The Square Box (chỉ chứa ảnh) --- */
+    .square-box {
+        width: 200px;
+        height: 200px;
+        background-color: white;
+        border: 1px solid black;
+        border-radius: 8px;
+        overflow: hidden;
+        transition: transform 0.3s ease, border-color 0.3s ease;
+        display: flex; /* Dùng flex để ảnh bên trong luôn được căn giữa */
+        justify-content: center;
+        align-items: center;
+    }
+
+    .square-box:hover {
+        transform: translateY(-5px);
+        border-color: #8a4dbf;
+    }
+
+    .square-box img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    /* --- "Stars" background effect (optional) --- */
+    .square-box::before {
+        content: '';
+        position: absolute;
+        top: 30px;
+        left: 20px;
+        width: 2px;
+        height: 2px;
+        background: white;
+        box-shadow: 120px 10px 0 white, 80px -40px 0 white, 50px 100px 0 white, 150px 130px 0 white, -10px 80px 0 white;
+        opacity: 0.3;
+    }
+
+    .card-unit {
+        display: flex;
+        flex-direction: column; /* Xếp h2 và square-box theo chiều dọc */
+        align-items: center;    /* Căn giữa chúng theo chiều ngang */
+        gap: 15px;              /* Tạo khoảng cách 15px giữa chữ và box */
+        text-align: center;     /* Đảm bảo chữ dài cũng được căn giữa */
+    }
+
+    .card-unit h2 {
+        color: black;
+        font-size: 1.2rem;
+        font-weight: bold;
+    }
+
+    /* Tùy chỉnh cho thẻ link bọc ngoài */
+    .card-link {
+        color: inherit; /* Kế thừa màu chữ từ phần tử cha */
+        text-decoration: none; /* Xóa gạch chân của link */
+    }
+
+    /* --- Responsive for smaller screens --- */
+    @media (max-width: 900px) {
+        .square-box {
+            width: 150px;
+            height: 150px;
+            font-size: 2rem;
+        }
+    }
+
+    @media (max-width: 680px) {
+        .container {
+            flex-direction: column; /* Xếp các box theo chiều dọc */
+        }
+    }
+    </style>
+</head>
+<body>
+    <h1>Research</h1>
+    <div class="container">
+
+      <a href="https://viamlab.com/vi/researches/" class="card-link">
+        <div class="card-unit">
+            <h2>Robotics</h2>
+            <div class="square-box">
+                <img src="robotics.jpg" alt="Robotics illustration" title="Chi tiết">
+            </div>
+        </div>
+      </a>
+        
+
+      <a href="https://viamlab.com/vi/researches/" class="card-link">
+        <div class="card-unit">
+            <h2>Automation</h2>
+            <div class="square-box">
+                <img src="automation.jpg" alt="Automation illustration" title="Chi tiết">
+            </div>
+        </div>
+      </a>
+        
+
+      <a href="https://viamlab.com/vi/researches/" class="card-link">
+        <div class="card-unit">
+            <h2>IIoT</h2>
+            <div class="square-box">
+                <img src="IIoT.jpg" alt="IIoT illustration" title="Chi tiết">
+            </div>
+        </div>
+      </a>
+        
+
+      <a href="https://viamlab.com/vi/researches/" class="card-link">
+        <div class="card-unit">
+            <h2>Digital Transformation</h2>
+            <div class="square-box">
+                <img src="Digital_Transformation.jpg" alt="Digital Transformation illustration" title="Chi tiết">
+            </div>
+        </div>
+      </a>
+        
+
+    </div>
+</body>
+</html>
